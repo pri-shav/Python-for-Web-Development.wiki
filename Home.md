@@ -118,4 +118,6 @@ Some possible improvements for this project include:
 
 ## Conclusion
 
-Python is a powerful language for web development, and this project provides a solid foundation for building dynamic websites using Flask and related technologies. With the skills and knowledge gained from this project, you can continue to explore the vast world of web development and create your own unique web applications.
+Python is a powerful language for web development, and this project provides a solid foundation for building dynamic websites using Flask and related technologies. With the skills and knowledge gained from this project, you can continue to explore the vast world of web development and create your own unique web applications. 
+
+Lesson from [Python training](https://www.igmguru.com/course/python-training/) 
